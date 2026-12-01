@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "mdast-util-gfm-table": "^2.0.0",
+    "mdast-util-gfm-table": "^2.0.1",
     "mdast-util-to-markdown": "^2.1.2"
   }
 }
